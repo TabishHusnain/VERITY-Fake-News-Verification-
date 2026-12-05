@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="verity_navy">#10233E</color>
+    <color name="verity_navy_dark">#0A1628</color>
+    <color name="verity_blue">#2878D0</color>
+    <color name="verity_blue_light">#EAF2FC</color>
+    <color name="verity_bg">#F4F7FB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="border_light">#E2E8F0</color>
+
+    <!-- Verdict Badge Colors -->
+    <color name="verdict_verified">#059669</color>
+    <color name="verdict_verified_bg">#ECFDF5</color>
+
+    <color name="verdict_mostly_true">#0284C7</color>
+    <color name="verdict_mostly_true_bg">#F0F9FF</color>
+
+    <color name="verdict_misleading">#D97706</color>
+    <color name="verdict_misleading_bg">#FFFBEB</color>
+
+    <color name="verdict_false">#DC2626</color>
+    <color name="verdict_false_bg">#FEF2F2</color>
+
+    <color name="verdict_unverified">#6B7280</color>
+    <color name="verdict_unverified_bg">#F3F4F6</color>
+
+    <color name="verdict_opinion">#7C3AED</color>
+    <color name="verdict_opinion_bg">#F5F3FF</color>
+</resources>

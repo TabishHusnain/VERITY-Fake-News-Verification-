@@ -1,0 +1,39 @@
+
+# ==============================
+# VERITY Android Project
+# ==============================
+
+# Gradle cache and build output
+.gradle/
+build/
+**/build/
+
+# Android Studio and IDE files
+.idea/
+*.iml
+
+# Local machine configuration
+local.properties
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated application packages
+*.apk
+*.aab
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Signing credentials
+*.jks
+*.keystore
+
+# Private service account credentials
+service-account*.json

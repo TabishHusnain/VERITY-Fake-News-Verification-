@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Shield Outer Path -->
+    <path
+        android:fillColor="#10233E"
+        android:pathData="M60,10 L105,28 C105,72 60,110 60,110 C60,110 15,72 15,28 Z" />
+    <!-- Shield Inner Highlight -->
+    <path
+        android:fillColor="#2878D0"
+        android:pathData="M60,18 L95,33 C95,68 60,98 60,98 C60,98 25,68 25,33 Z" />
+    <!-- Core Navy Shield Center -->
+    <path
+        android:fillColor="#0A1628"
+        android:pathData="M60,24 L88,37 C88,65 60,90 60,90 C60,90 32,65 32,37 Z" />
+    <!-- Checkmark & Verification Icon -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,58 L55,70 L78,44" />
+</vector>

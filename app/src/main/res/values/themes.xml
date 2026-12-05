@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.VERITY2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verity_navy</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/verity_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/verity_navy</item>
+        <item name="android:windowBackground">@color/verity_bg</item>
+    </style>
+
+    <style name="Theme.VERITY2" parent="Base.Theme.VERITY2" />
+
+    <!-- Splash Theme using AndroidX SplashScreen -->
+    <style name="Theme.VERITY.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/verity_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/verity_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.VERITY2</item>
+    </style>
+</resources>

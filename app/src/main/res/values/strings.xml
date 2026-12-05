@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VERITY</string>
+    <string name="app_tagline">Know What Is True.</string>
+    <string name="app_disclaimer">VERITY provides grounded evidence analysis to assist media literacy and research. Always verify critical decisions with multiple primary sources.</string>
+</resources>
